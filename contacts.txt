@@ -1,0 +1,4 @@
+rajath,9876543210,arya@gmail.com
+rakshith,8765432190,roi@gmail.com
+rajath,8088799120,rajath@gmail.com
+priya,7483496824,priya@gmail.com
